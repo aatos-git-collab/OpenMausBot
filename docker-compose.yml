@@ -16,7 +16,7 @@ services:
       - data:/data
       - edge:/run/openmausbot
       - data/.openmausbot:/data/.openmausbot
-      - data/.hermes:data/.hermes
+      - data/.hermes:/data/.hermes
     environment:
       OMB_PORT: "8799"
       OMB_WEBHOOK_PORT: "8800"
